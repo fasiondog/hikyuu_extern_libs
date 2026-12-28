@@ -6,24 +6,23 @@ package("hikyuu")
 
     add_urls("https://github.com/fasiondog/hikyuu/archive/refs/tags/$(version).tar.gz",
         "https://github.com/fasiondog/hikyuu.git")
+    add_versions("3.0.5", "0453fa6c1e1f2c82049ab7d0ba028f2b17a197b830834f4f01e563c6b0e18a44")    
     add_versions("2.8.3", "a4f7b347328f5db5b83c1b974840495fb59a1b303dc42a965ce22848c38aad4a")    
-    -- add_versions("2.7.9", "507127fdd010b5a455e811916afc7eb0670ca106f242f0453001f4426fad5598")        
-    -- add_versions("2.7.8", "b9c3d75889e0f1c64a803844f10d314373d411cf8d2278f76daf3adf7a474b52")
 
     if is_plat("linux") then
         if is_arch("x64", "x86_64") then
+            add_resources("3.0.5", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_3.0.5_linux_x86_64.zip", "0ddb273ee6e9692683f9743d1a4f9cc5b54b99f6bb66e8c301b9c67028cc4724")
             add_resources("2.8.3", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.8.3_linux_x86_64.zip", "dbe88e4091af20444ff0aece787ae201ceb6c013ddba8e6ead1779a58d4ba447")
-            add_resources("2.7.8", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.7.8_linux_x86_64.zip", "c860fe90dfbc47f4090c7b3b915d2a6d67f7bee071e561ac3ef6247d07fa2b7c")
         elseif is_arch("aarch64", "arm64") then
+            add_resources("3.0.5", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_3.0.5_linux_aarch64.zip", "158984928446c54cfffdd46f1917933c87c42fa069b7b852a59dbe649a41b0aa")
             add_resources("2.8.3", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.8.3_linux_aarch64.zip", "de4ff19d10cf0ff6db066605f8d863d114f758344a047c615c384864e1caa87e")
-            add_resources("2.7.8", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.7.8_linux_aarch64.zip", "65ba31d88e7a28f081ddf1881d76a23585af1a9d3d17389e79cbbc72854bc4c4")
         end
     elseif is_plat("windows") then
+        add_resources("3.0.5", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_3.0.5_windows_amd64.zip", "4c915bebc4b45bef8aee0da3cb623e3f1f98f6e32163d8b8fe231622c421aede")
         add_resources("2.8.3", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.8.3_windows_amd64.zip", "32c6c568d04db1c040885c80b686770b65df8e265f9c145577ce0e6d7d3d5441")
-        add_resources("2.7.8", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.7.8_windows_amd64.zip", "261ab655757e26aa465ab096c644a6a76bcc6ae204cbc1d58045c4e7891ac60b")
     elseif is_plat("macosx") then
+        add_resources("3.0.5", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_3.0.5_macosx_arm64.zip", "f513e839e9decaa72fe84d67e6e7ed4fcf106ab36dd1563ac40289b4f3659a30")   
         add_resources("2.8.3", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.8.3_macosx_arm64.zip", "9862614e630c5e3f7736c1530d6b841ca4da65aab6f70c552d871452d8afb174")
-        add_resources("2.7.8", "hku_plugin", "https://github.com/fasiondog/hikyuu_extern_libs/releases/download/plugin/hikyuu_plugin_2.7.8_macosx_arm64.zip", "16547ffcfa8897bd9cbab067fc9b81237c976723afe61a97971b9cd906e48b88")
     end
 
 
